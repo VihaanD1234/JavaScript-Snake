@@ -3,16 +3,11 @@ JavaScript Snake
 By Patrick Gillespie
 http://patorjk.com/games/snake
 */
-
 body {
   margin: 0px;
   padding: 0px;
-  background-color: rgb(0, 0, 0);
-}
-
-.snake-toolbar {
-  font-family: Electrolize;
-  color: rgb(255, 255, 255);
+  background-color: black;
+  color: white;
 }
 
 #game-area {
@@ -20,29 +15,29 @@ body {
   padding: 0px;
 }
 
-#game-area:focus {
-  outline: none;
+#mode-wrapper {
+  color: #00ffea;
+  font-family: Verdana, arial, helvetica, sans-serif;
+  font-size: 14px;
 }
 
-#mode-wrapper {
-  font-family: Electrolize;
-  font-size: 14px;
-  color: rgb(0, 110, 255);
+#game-area:focus {
+  outline: none;
 }
 
 a.snake-link,
 a.snake-link:link,
 a.snake-link:visited {
-  color: rgb(0, 247, 255);
+  color: #0073ff;
 }
 
 a.snake-link:hover {
-  color: rgb(0, 60, 255);
+  color: #00a6ff;
 }
 
 .snake-pause-screen {
-  font-family: Electrolize;
-  font-size: 16px;
+  font-family: Verdana, arial, helvetica, sans-serif;
+  font-size: 14px;
   position: absolute;
   width: 300px;
   height: 80px;
@@ -52,17 +47,16 @@ a.snake-link:hover {
   margin-top: -40px;
   margin-left: -150px;
   display: none;
-  background-color: #00e1ff;
-  color: rgb(140, 0, 255);
+  background-color: rgb(255, 0, 0);
+  color: rgb(0, 123, 255);
 }
 
 .snake-panel-component {
   position: absolute;
-  font-family: Electrolize;
-  font-size: 16px;
-  color: #00d9ff;
+  font-family: Verdana, arial, helvetica, sans-serif;
+  font-size: 14px;
+  color: #ae00ff;
   text-align: center;
-  background-color: #1100ff;
   padding: 8px;
   margin: 0px;
 }
@@ -70,25 +64,26 @@ a.snake-link:hover {
 .snake-snakebody-block {
   margin: 0px;
   padding: 0px;
-  background-color: rgb(0, 247, 255);
+  background-color: #cc00ff;
   position: absolute;
-  border: 0px solid black;
+  border: 0px solid #000080;
   background-repeat: no-repeat;
 }
 
 .snake-snakebody-alive {
-  background-image: url("src/css/images/snakeblock.png");
+  background-image: url("src/cssss/images/snakeblock.png"),
+    url("src/css/images/snakeblock.png");
 }
-
 .snake-snakebody-dead {
-  background-image: url("src/css/images/dead-dark-snakeblock.png");
+  background-image: url("src/cssss/images/deadblock.png"),
+    url("src/css/images/deadblock.png");
 }
 
 .snake-food-block {
   margin: 0px;
   padding: 0px;
-  background-color: rgb(255, 0, 234);
-  border: 2px solid black;
+  background-color: aqua;
+  border: 0px solid #000080;
   position: absolute;
 }
 
@@ -96,8 +91,8 @@ a.snake-link:hover {
   margin: 0px;
   padding: 0px;
   position: absolute;
-  background-color: rgb(0, 180, 180);
-  border: 3px solid black;
+  background-color: rgb(0, 38, 255);
+  border: 0px solid rgb(246, 0, 246);
 }
 
 .snake-game-container {
@@ -106,16 +101,15 @@ a.snake-link:hover {
   border-width: 0px;
   border-style: none;
   zoom: 1;
-  background-color: #3e2e44;
   position: relative;
 }
 
 .snake-welcome-dialog {
   padding: 8px;
   margin: 0px;
-  background-color: black;
-  color: whitesmoke;
-  font-family: Electrolize;
+  background-color: #080bde;
+  color: #ffffff;
+  font-family: Verdana, arial, helvetica, sans-serif;
   font-size: 14px;
   position: absolute;
   top: 50%;
@@ -132,10 +126,10 @@ a.snake-link:hover {
 .snake-win-dialog {
   padding: 8px;
   margin: 0px;
-  background-color: black;
-  color: whitesmoke;
-  font-family: Electrolize;
-  font-size: 16px;
+  background-color: #ff0000;
+  color: #ffffff;
+  font-family: Verdana, arial, helvetica, sans-serif;
+  font-size: 14px;
   position: absolute;
   top: 50%;
   left: 50%;
